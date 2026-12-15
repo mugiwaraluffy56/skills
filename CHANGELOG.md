@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.0.0
+
+### Major Changes
+
+- [#3](https://github.com/mugiwaraluffy56/skills/pull/3) [`e63db6e`](https://github.com/mugiwaraluffy56/skills/commit/e63db6e25d49d64e384c03c52244d1e7bda4879a) Thanks [@mugiwaraluffy56](https://github.com/mugiwaraluffy56)! - Replace the four previous skills with seven independently installable skills for the FBX workflow. Update prompts that refer to the retired skills. The plugin name stays `personal-skills`.
+
+  The new workflow carries the same acceptance checks from the original request to the final result. Use `fbx-define` for scope, `fbx` for delivery, and `fbx-inspect` or `fbx-verify` for review. The standalone open-source research workflow is retired. Pin the previous revision if you depend on it.
+
+### Minor Changes
+
+- [#5](https://github.com/mugiwaraluffy56/skills/pull/5) [`9615dbf`](https://github.com/mugiwaraluffy56/skills/commit/9615dbf0dfaefea7ed16a9647c9520b1bd39619e) Thanks [@mugiwaraluffy56](https://github.com/mugiwaraluffy56)! - Add nine optional specialists and task-based routing to `fbx`. The collection now covers research, investigation, architecture, orchestration, refactoring, benchmarking, visual parity, shipping and evaluation.
+
+  Users of the earlier `oss-reuse-atlas` can use `fbx-research` for a full atlas with the original validation format. Existing FBX skills still work independently.
+
+- [#8](https://github.com/mugiwaraluffy56/skills/pull/8) [`771eef8`](https://github.com/mugiwaraluffy56/skills/commit/771eef8de11e676e776f231528b609e2aea4144c) Thanks [@mugiwaraluffy56](https://github.com/mugiwaraluffy56)! - Add `fbx-optimize` for structural performance and cost improvements. Keep `fbx-benchmark` focused on measurement.
+
+### Patch Changes
+
+- [#6](https://github.com/mugiwaraluffy56/skills/pull/6) [`f68a374`](https://github.com/mugiwaraluffy56/skills/commit/f68a374ed43e9f9d0c98de01ec84132a81af32e3) Thanks [@mugiwaraluffy56](https://github.com/mugiwaraluffy56)! - Shorten all 16 skill entry points. Load trace analysis, parallel coordination and evidence report formats only when needed. Preserve standalone skill names and validation commands.
+
+- [#7](https://github.com/mugiwaraluffy56/skills/pull/7) [`67f03a2`](https://github.com/mugiwaraluffy56/skills/commit/67f03a2e513f69ba3ebf74f8ac4fa01f10b26c1e) Thanks [@mugiwaraluffy56](https://github.com/mugiwaraluffy56)! - Strengthen nine existing FBX skills with focused checks for scope, failure cases, agent handoffs, design, review and delivery. Load scenario and handoff examples only when relevant.
+
 ## 0.2.0
 
 ### Minor Changes
