@@ -7,6 +7,23 @@ description: "Use for FBX (Feature, Behavior, Experience) software engineering r
 
 Work in order. Settle the outcome, walk the behavior, then specify the experience **before** choosing an implementation. Carry the same checks through delivery. Use the project's tools and permissions. No framework setup required.
 
+## Route by the task
+
+Check the host's available skills. Automatically load only the installed specialist instructions that resolve a concrete need, using the host's skill mechanism. Start with the closest match and add another only when the work reaches that decision. Skip routing for trivial edits. The user's scope always governs. Never install dependencies, invoke yourself recursively or delegate just because a skill is available.
+
+| Need | Specialist |
+| --- | --- |
+| Compare upstream implementations or licenses | `fbx-research` |
+| Clarify scope or reproduce an unexplained failure | `fbx-define` or `fbx-investigate` |
+| Design transitions, consumer feedback or ownership | `fbx-behave`, `fbx-feel` or `fbx-architect` |
+| Split dependent work or coordinate reviews | `fbx-orchestrate` |
+| Preserve behavior while simplifying code | `fbx-refactor` |
+| Measure performance or compare rendered states | `fbx-benchmark` or `fbx-parity` |
+| Find regressions, verify known requirements or improve a working flow | `fbx-inspect`, `fbx-verify` or `fbx-polish` |
+| Manage a requested release stage or evaluate a workflow | `fbx-ship` or `fbx-eval` |
+
+Carry forward the same outcome, constraints and observations. Avoid duplicate reports. For specialist-only requests, stop at the requested deliverable. If a skill is absent, use the relevant steps below directly and state any capability gap. Routing never grants permission for external actions.
+
 ## Start at the real entry point
 
 Read the request, local instructions, closest analogous flow and relevant tests. Trace a caller to the authoritative result and back. Separate observed facts, explicit constraints and reversible assumptions. Resolve questions from the code first. Ask only about decisions that materially change the outcome or risk, with a recommended option. Continue independent work.
@@ -45,6 +62,8 @@ For nontrivial work write one compact row per meaningful scenario. Use stable ID
 
 Use [worked examples](references/examples.md) only when recovery or measurement is unclear. Revisit F or B if X exposes an unresolved decision.
 
-When building, reproduce the issue or add a discriminating check first. Implement the smallest complete path across affected boundaries. Include real failure handling. Rerun the check and nearby regressions. For high-risk invariants show the check catches a known violation using a safe fixture or pre-fix run. Keep unrelated changes out.
+Build one observable outcome at a time. Start at the public interface where a consumer could notice the failure. Reproduce it or write one check and confirm it fails for the intended reason. Make the smallest complete change across the necessary layers, including safeguards. Rerun the check and nearby regressions before moving on. If the test stays green when the behavior is broken, change what it observes.
+
+For unclear bugs, compare the failing case to a working control before editing. For multi-step work, ask whether stopping after the current change leaves existing callers in a safe state. Combine steps that must ship together.
 
 Compare the final result to the original rows. Report failures first with reproduction, then concrete evidence and gaps. Mark each requirement **pass**, **fail** or **unverified**. State the revision and environment when relevant. A mock proves only the exercised boundary. Do not average away a failed requirement, silently loosen the target or claim independent review of your own work. Fix in-scope failures and recheck when authorized.

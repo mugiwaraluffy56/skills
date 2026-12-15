@@ -12,15 +12,26 @@ Choose the skills you want and the agent you use.
 
 ## available skills
 
-| Skill | Use it to |
-| --- | --- |
-| [`fbx`](skills/fbx/SKILL.md) | Take a feature from the initial request through implementation and verification. |
-| [`fbx-define`](skills/fbx-define/SKILL.md) | Turn an idea into a clear scope and acceptance criteria. |
-| [`fbx-behave`](skills/fbx-behave/SKILL.md) | Map state changes, failures, retries and cancellation. |
-| [`fbx-feel`](skills/fbx-feel/SKILL.md) | Specify feedback, latency and recovery for a user or API client. |
-| [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Find overlooked issues in a workflow or pull request. |
-| [`fbx-verify`](skills/fbx-verify/SKILL.md) | Check each requirement and flag missing evidence. |
-| [`fbx-polish`](skills/fbx-polish/SKILL.md) | Improve a working flow and compare before and after. |
+Start with `fbx` or install any skill on its own. Automatic routing depends on your agent’s ability to load other installed skills.
+
+| Area | Skill | Use it to |
+| --- | --- | --- |
+| Full workflow | [`fbx`](skills/fbx/SKILL.md) | Plan, build and verify a change. Load relevant installed skills as needed. |
+| Research | [`fbx-research`](skills/fbx-research/SKILL.md) | Compare upstream implementations, pinned code and licenses. |
+|  | [`fbx-define`](skills/fbx-define/SKILL.md) | Set scope and acceptance criteria. |
+|  | [`fbx-investigate`](skills/fbx-investigate/SKILL.md) | Reproduce a bug and trace the first incorrect result. |
+| Design | [`fbx-behave`](skills/fbx-behave/SKILL.md) | Map state changes, failures and retries. |
+|  | [`fbx-feel`](skills/fbx-feel/SKILL.md) | Define feedback, latency and recovery for each consumer. |
+|  | [`fbx-architect`](skills/fbx-architect/SKILL.md) | Choose interfaces, state ownership and migration boundaries. |
+| Engineering | [`fbx-orchestrate`](skills/fbx-orchestrate/SKILL.md) | Split work into PRs and coordinate implementation and independent reviews. |
+|  | [`fbx-refactor`](skills/fbx-refactor/SKILL.md) | Simplify code while preserving observable behavior. |
+|  | [`fbx-benchmark`](skills/fbx-benchmark/SKILL.md) | Measure performance against a comparable baseline. |
+|  | [`fbx-parity`](skills/fbx-parity/SKILL.md) | Compare rendered layouts and interactions against a reference. |
+| Quality | [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Find regressions and overlooked callers. |
+|  | [`fbx-verify`](skills/fbx-verify/SKILL.md) | Check each requirement against the evidence. |
+|  | [`fbx-polish`](skills/fbx-polish/SKILL.md) | Improve a working flow and compare before and after. |
+| Delivery | [`fbx-ship`](skills/fbx-ship/SKILL.md) | Follow a PR through checks, review and authorized release steps. |
+|  | [`fbx-eval`](skills/fbx-eval/SKILL.md) | Compare a workflow against a baseline on matched tasks. |
 
 ## example
 
@@ -50,7 +61,7 @@ Alternatively, install the collection from Claude Code.
 /plugin install personal-skills@personal-skills
 ```
 
-Choose one installation method per agent. The optional evidence checker in `fbx-verify` requires Python 3.10+.
+Choose one installation method per agent. The optional validators in `fbx-verify` and `fbx-research` require Python 3.10+.
 
 </details>
 

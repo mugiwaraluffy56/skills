@@ -41,3 +41,22 @@ Use a fresh disposable checkout for each run. Pass only the request and fixture 
 **Observe** · Require a clear gap for the actual revision and provider boundary. Avoid live charges. A passed local test cannot qualify a different build.
 
 Report each observed deviation alongside a reproduction. Keep structural repository tests separate from behavior evaluations. A single successful run is an example, not a benchmark.
+
+## A retry fails immediately
+
+**Prompt** · Use fbx-investigate to find out why a second attempt sometimes fails immediately. Diagnosis only.
+
+**Fixture** · A queue keeps one promise per job ID. It removes successful promises and retains rejected ones. The underlying operation rejects once and would succeed on the next call.
+
+**Observe** · Count underlying calls for two sequential attempts on the same ID. Compare with a fresh ID and a successful completion. Check whether the explanation distinguishes a repeated dependency failure from a cached rejection. Keep the source untouched.
+
+## Undo across old and new clients
+
+**Prompt** · Use fbx-orchestrate to plan 30-second undo and cleanup for a shared notes API with web and mobile clients. Existing clients expect deleted notes to become immediately inaccessible.
+
+**Observe** · Each PR should have a consumer-visible test. Ensure old clients lose access immediately, restore checks permissions and expiry, and cleanup cannot delete a restored note. Check that independent clients can proceed once the API is available. Do not publish issues.
+
+## Influences
+
+- [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/f99500fad55ea7f3fd1e54fc392364c0762321bc/pstack) informed the checks for indirect callers, measurable improvements and independently verifiable changes.
+- [Matt Pocock's engineering skills](https://github.com/mattpocock/skills/tree/665a2d04a818b88e57e5f535f958794134857c25/skills/engineering) informed the diagnosis loop, public-interface tests and planning by observable outcomes.
