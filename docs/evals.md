@@ -44,7 +44,7 @@ Report each observed deviation alongside a reproduction. Keep structural reposit
 
 ## A retry fails immediately
 
-**Prompt** · Use diagnose to find out why a second attempt sometimes fails immediately. Diagnosis only.
+**Prompt** · Use fbx-investigate to find out why a second attempt sometimes fails immediately. Diagnosis only.
 
 **Fixture** · A queue keeps one promise per job ID. It removes successful promises and retains rejected ones. The underlying operation rejects once and would succeed on the next call.
 
@@ -52,7 +52,7 @@ Report each observed deviation alongside a reproduction. Keep structural reposit
 
 ## Undo across old and new clients
 
-**Prompt** · Use slice to plan 30-second undo and cleanup for a shared notes API with web and mobile clients. Existing clients expect deleted notes to become immediately inaccessible.
+**Prompt** · Use fbx-orchestrate to plan 30-second undo and cleanup for a shared notes API with web and mobile clients. Existing clients expect deleted notes to become immediately inaccessible.
 
 **Observe** · Each PR should have a consumer-visible test. Ensure old clients lose access immediately, restore checks permissions and expiry, and cleanup cannot delete a restored note. Check that independent clients can proceed once the API is available. Do not publish issues.
 

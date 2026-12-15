@@ -27,7 +27,7 @@ Use a flat `skills/<name>/SKILL.md` layout. Both the skills CLI and Claude Code'
 
 ## Check
 
-Run `npm ci` once, then `npm run check` with Python 3.10+ installed. Validation checks repository metadata, flat layout, frontmatter, unique names, README discovery and links. Tests cover Node tooling and the optional Python evidence checker. Inside skills, symlinks are rejected for portable distribution. Edit the shared instructions in the root `AGENTS.md`. Keep `CLAUDE.md` as a relative symlink to `AGENTS.md`. Use [the evaluation scenarios](evals.md) to test behavior separately.
+Run `npm ci` once, then `npm run check` with Python 3.10+ installed. Validation checks repository metadata, flat layout, frontmatter, unique names, README discovery and links. Tests cover Node tooling and both optional Python validators. Inside skills, symlinks are rejected for portable distribution. Edit the shared instructions in the root `AGENTS.md`. Keep `CLAUDE.md` as a relative symlink to `AGENTS.md`. Use [the evaluation scenarios](evals.md) to test behavior separately.
 
 Before publishing a skill, test it in a disposable consumer project using the installation commands in the README. Verify discovery, invocation, linked resources, and any helpers on the agents you claim to support.
 

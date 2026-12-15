@@ -42,3 +42,12 @@ test('all Markdown resource links resolve inside the independently installed ski
     }
   }
 });
+
+test('FBX routing lists each available specialist exactly once', async () => {
+  const entry = await read(join(skills, 'fbx', 'SKILL.md'));
+  const section = entry.split('## Route by the task')[1]?.split('\n## ')[0];
+  assert.ok(section, 'missing routing guidance');
+  const routes = [...section.matchAll(/`(fbx-[a-z0-9-]+)`/g)].map(match => match[1]);
+  const installed = (await readdir(skills)).filter(name => name.startsWith('fbx-'));
+  assert.deepEqual(routes.sort(), installed.sort());
+});

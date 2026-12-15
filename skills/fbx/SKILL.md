@@ -7,6 +7,23 @@ description: "Use for FBX (Feature, Behavior, Experience) software engineering r
 
 Work in order. Settle the outcome, walk the behavior, then specify the experience **before** choosing an implementation. Carry the same checks through delivery. Use the project's tools and permissions. No framework setup required.
 
+## Route by the task
+
+Check the host's available skills. Automatically load only the installed specialist instructions that resolve a concrete need, using the host's skill mechanism. Start with the closest match and add another only when the work reaches that decision. Skip routing for trivial edits. The user's scope always governs. Never install dependencies, invoke yourself recursively or delegate just because a skill is available.
+
+| Need | Specialist |
+| --- | --- |
+| Compare upstream implementations or licenses | `fbx-research` |
+| Clarify scope or reproduce an unexplained failure | `fbx-define` or `fbx-investigate` |
+| Design transitions, consumer feedback or ownership | `fbx-behave`, `fbx-feel` or `fbx-architect` |
+| Split dependent work or coordinate reviews | `fbx-orchestrate` |
+| Preserve behavior while simplifying code | `fbx-refactor` |
+| Measure performance or compare rendered states | `fbx-benchmark` or `fbx-parity` |
+| Find regressions, verify known requirements or improve a working flow | `fbx-inspect`, `fbx-verify` or `fbx-polish` |
+| Manage a requested release stage or evaluate a workflow | `fbx-ship` or `fbx-eval` |
+
+Carry forward the same outcome, constraints and observations. Avoid duplicate reports. For specialist-only requests, stop at the requested deliverable. If a skill is absent, use the relevant steps below directly and state any capability gap. Routing never grants permission for external actions.
+
 ## Start at the real entry point
 
 Read the request, local instructions, closest analogous flow and relevant tests. Trace a caller to the authoritative result and back. Separate observed facts, explicit constraints and reversible assumptions. Resolve questions from the code first. Ask only about decisions that materially change the outcome or risk, with a recommended option. Continue independent work.
