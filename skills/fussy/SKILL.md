@@ -1,0 +1,50 @@
+---
+name: fussy
+description: "Use for 'be fussy', FBX (Feature, Behavior, Experience) engineering requests or end-to-end changes where behavior and consumer experience need to be designed and verified together. Applies to UI, APIs, workers and infrastructure. Honor spec-only and review-only requests."
+---
+
+# Fussy
+
+Work in order. Settle the outcome, walk the behavior, then specify the experience **before** choosing an implementation. Carry the same checks through delivery. Use the project's tools and permissions. No framework setup required.
+
+## Start at the real entry point
+
+Read the request, local instructions, closest analogous flow and relevant tests. Trace a caller to the authoritative result and back. Separate observed facts, explicit constraints and reversible assumptions. Resolve questions from the code first. Ask only about decisions that materially change the outcome or risk, with a recommended option. Continue independent work.
+
+Respect the requested mode. For planning, return the proposed checks and stop. For review, reconstruct expectations from the request before inspecting the diff, report findings without edits. For authorized implementation, carry through verification. Never infer permission to deploy or touch live data.
+
+Scale by consequence. A mechanical change needs one preserved invariant and its check. For ordinary work, keep a short list inline. For durable writes, money, cross-tenant effects or concurrent actors, trace ownership and failure boundaries explicitly. Reuse an existing issue or spec when present. Create no extra files by default.
+
+## F · Feature
+
+Classify the change. Name the actor, trigger, desired observable outcome and scope boundary. For a bug, capture expected versus reproduced behavior. For refactors, specify what must stay identical. For optimization, record a comparable baseline. Preserve accepted requirements and IDs. Separate suggestions from commitments.
+
+## B · Behavior
+
+Walk one successful path from the consumer's action through the state change to the returned result. For each consequential transition identify the owner, precondition, event, effect and observable result. Then choose the failure most likely to fool a passing happy-path test. Change the timing, actor, input or permission. Specify what must **never** happen, which state survives and how recovery ends.
+
+For asynchronous work distinguish accepted, running, committed and acknowledged. Resolve late results, cancellation and conflicting retries where applicable. If an external effect is uncertain, reconcile it before replay. Do not promise exactly-once delivery without a mechanism and evidence.
+
+## X · Experience
+
+For each important behavior ask who notices, what they can tell, how long they wait, and what they can do next. Check the actual surface. Reuse product conventions.
+
+- People using UI or CLI need truthful feedback, accessible controls, continuity and a way to recover.
+- API, worker and infrastructure consumers need stable outcomes, actionable errors, bounded waiting and diagnosable recovery. Add no UI without a user need.
+- For no observable impact, state the preserved invariant and why. Avoid invented requirements.
+
+Separate acknowledgement from completion. Source any numerical budget from a requirement or baseline. Label proposed thresholds. Describe the measurement boundary, workload and environment. Leave subjective quality for human judgment when a proxy cannot decide it.
+
+## Deliver and verify
+
+For nontrivial work write one compact row per meaningful scenario. Use stable IDs only if useful. Example for cancelling dictation:
+
+| Goal | Event and invariant | Experience | Check |
+| --- | --- | --- | --- |
+| F1 Keep the draft | B1 Cancel, then a final transcript arrives. No insertion or send. | X1 Draft and focus stay in the original composer. | Delay a fake response, cancel, deliver it, assert text, focus and zero sends. Check actual mic release separately. |
+
+Use [worked examples](references/examples.md) only when recovery or measurement is unclear. Revisit F or B if X exposes an unresolved decision.
+
+When building, reproduce the issue or add a discriminating check first. Implement the smallest complete path across affected boundaries. Include real failure handling. Rerun the check and nearby regressions. For high-risk invariants show the check catches a known violation using a safe fixture or pre-fix run. Keep unrelated changes out.
+
+Compare the final result to the original rows. Report failures first with reproduction, then concrete evidence and gaps. Mark each requirement **pass**, **fail** or **unverified**. State the revision and environment when relevant. A mock proves only the exercised boundary. Do not average away a failed requirement, silently loosen the target or claim independent review of your own work. Fix in-scope failures and recheck when authorized.
