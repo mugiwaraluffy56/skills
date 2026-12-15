@@ -18,6 +18,7 @@ Select the narrowest installed skill for the current decision. Load another only
 | Specify transitions / consumer feedback / ownership | `fbx-behave` / `fbx-feel` / `fbx-architect` |
 | Split work or coordinate authorized reviewers | `fbx-orchestrate` |
 | Preserve behavior while simplifying code | `fbx-refactor` |
+| Improve performance or resource cost | `fbx-optimize` |
 | Measure performance / compare rendered states | `fbx-benchmark` / `fbx-parity` |
 | Discover defects / check agreed requirements / improve a flow | `fbx-inspect` / `fbx-verify` / `fbx-polish` |
 | Manage release stages / compare agent workflows | `fbx-ship` / `fbx-eval` |
