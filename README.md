@@ -14,6 +14,8 @@ Choose the skills you want and the agent you use.
 
 | Skill | Use it to |
 | --- | --- |
+| [`diagnose`](skills/diagnose/SKILL.md) | Reproduce a bug and test competing explanations before changing code. |
+| [`slice`](skills/slice/SKILL.md) | Split an agreed feature into testable PRs and flag what can start in parallel. |
 | [`fbx`](skills/fbx/SKILL.md) | Take a feature from the initial request through implementation and verification. |
 | [`fbx-define`](skills/fbx-define/SKILL.md) | Turn an idea into a clear scope and acceptance criteria. |
 | [`fbx-behave`](skills/fbx-behave/SKILL.md) | Map state changes, failures, retries and cancellation. |

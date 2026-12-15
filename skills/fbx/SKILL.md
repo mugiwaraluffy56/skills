@@ -45,6 +45,8 @@ For nontrivial work write one compact row per meaningful scenario. Use stable ID
 
 Use [worked examples](references/examples.md) only when recovery or measurement is unclear. Revisit F or B if X exposes an unresolved decision.
 
-When building, reproduce the issue or add a discriminating check first. Implement the smallest complete path across affected boundaries. Include real failure handling. Rerun the check and nearby regressions. For high-risk invariants show the check catches a known violation using a safe fixture or pre-fix run. Keep unrelated changes out.
+Build one observable outcome at a time. Start at the public interface where a consumer could notice the failure. Reproduce it or write one check and confirm it fails for the intended reason. Make the smallest complete change across the necessary layers, including safeguards. Rerun the check and nearby regressions before moving on. If the test stays green when the behavior is broken, change what it observes.
+
+For unclear bugs, compare the failing case to a working control before editing. For multi-step work, ask whether stopping after the current change leaves existing callers in a safe state. Combine steps that must ship together.
 
 Compare the final result to the original rows. Report failures first with reproduction, then concrete evidence and gaps. Mark each requirement **pass**, **fail** or **unverified**. State the revision and environment when relevant. A mock proves only the exercised boundary. Do not average away a failed requirement, silently loosen the target or claim independent review of your own work. Fix in-scope failures and recheck when authorized.
