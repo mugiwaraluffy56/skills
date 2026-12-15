@@ -8,14 +8,14 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const read = path => readFile(path, 'utf8');
 const skills = join(root, 'skills');
 
-test('root instructions point to CLAUDE.md without an import loop', async () => {
-  const entry = join(root, 'AGENTS.md');
+test('CLAUDE.md links directly to the shared instructions in AGENTS.md', async () => {
+  const entry = join(root, 'CLAUDE.md');
   // Git can materialize the target text on Windows without symlink support.
   const target = (await lstat(entry)).isSymbolicLink()
     ? await readlink(entry) : process.platform === 'win32' && await read(entry);
-  assert.equal(target, 'CLAUDE.md');
+  assert.equal(target, 'AGENTS.md');
   assert.ok((await lstat(join(root, target))).isFile());
-  assert.doesNotMatch(await read(join(root, target)), /^@(?:\.\/)?AGENTS\.md/m);
+  assert.doesNotMatch(await read(join(root, target)), /^@(?:\.\/)?(?:AGENTS|CLAUDE)\.md/m);
 });
 
 test('README lists each installed skill once and links to real files', async () => {

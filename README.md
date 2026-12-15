@@ -1,70 +1,56 @@
 # FBX
 
-Coding agent skills for **Feature, Behavior, Experience** (FBX).
+**Feature, Behavior, Experience.** A set of skills that helps coding agents decide what to build, work through edge cases, and check the result from the user's side.
 
-> Use FBX to add voice input. I want to dictate a message, edit it, then send it myself.
+## install
 
-A transcription endpoint can work perfectly while an old recording lands in the wrong conversation. FBX asks the agent to follow the change all the way back to the person or system using it.
-
-| Step | Question | Dictation example |
-| --- | --- | --- |
-| **F** · Feature | What should the consumer accomplish? | Dictate into the current draft. Only the user sends it. |
-| **B** · Behavior | What happens when events arrive out of order? | After cancellation, even a late transcript cannot insert text or send a message. |
-| **X** · Experience | What can the consumer tell and do next? | The draft and caret survive. The user can keep typing. |
-
-**How to check it** · Hold a transcription response, cancel, type another word, then release the response. Check the text, caret and send count. Verify microphone release separately.
-
-The same questions work without a UI. For a background job, check what a caller sees after an uncertain write and whether retrying can duplicate the effect. [See examples](skills/fbx/references/examples.md).
-
-## Start with one skill
-
-```bash
+```sh
 npx skills@latest add mugiwaraluffy56/skills --skill fbx
 ```
 
-Choose your agent in the installer. Add `-g` for global availability. For a local checkout, replace `mugiwaraluffy56/skills` with its absolute path. Use Node.js 22.20+ for the CLI.
+Choose your agent, then try a prompt.
 
-```text
-Use fbx to plan sandbox recovery. No code yet.
-Use fbx to fix stale search results when requests finish out of order.
-Use fbx to review this branch against the original issue. Read only.
-```
+> Use fbx to add voice input to the composer. Let me edit the transcript before I send it.
 
-Start with the requested outcome. FBX uses one check for mechanical changes, a short set of scenarios for ordinary work, and explicit failure and recovery checks for risky changes. No mandatory spec files or extra agents. Give the agent only the access needed for the task.
+## how it works
 
-## Pick a narrower skill
-
-Every skill works on its own. Start with [fbx](skills/fbx/SKILL.md) for the full workflow. Use the others to focus on one decision.
-
-| Skill | Example request |
+| Step | What the agent checks |
 | --- | --- |
-| [fbx-define](skills/fbx-define/SKILL.md) | Scope offline editing. What belongs in the first version? |
-| [fbx-behave](skills/fbx-behave/SKILL.md) | Map cancellation racing a successful upload. |
-| [fbx-feel](skills/fbx-feel/SKILL.md) | What should our API client see during recovery? |
-| [fbx-inspect](skills/fbx-inspect/SKILL.md) | Audit this diff for regressions without editing. |
-| [fbx-verify](skills/fbx-verify/SKILL.md) | Check every promise in the issue against the current build. |
-| [fbx-polish](skills/fbx-polish/SKILL.md) | Improve CLI error recovery while preserving the JSON output. |
+| **Feature** | Dictation inserts text into the current draft. Only the user can send it. |
+| **Behavior** | If the user cancels, a late transcript can't overwrite anything they type afterward. |
+| **Experience** | Recording stops, the draft stays intact, and the user can keep typing without clicking back into the composer. |
 
-Inspect looks for overlooked issues. Verify starts from known requirements and reports what passed, failed or remains unverified. Its optional offline [coverage checker](skills/fbx-verify/SKILL.md#optional-automated-coverage-check) needs Python 3.10+. It checks the report's consistency. You still need to inspect the evidence.
+One test catches a subtle bug. Delay the transcript, cancel dictation, type a word, then let the response arrive. The word should still be there, the cursor should stay put, and nothing should have been sent.
 
-## Install the collection
+For a background job, experience might mean knowing whether a timed-out request is safe to retry. [See more examples](skills/fbx/references/examples.md).
 
-```bash
-npx skills@latest add mugiwaraluffy56/skills --list
-npx skills@latest add mugiwaraluffy56/skills
-```
+## skills
 
-Alternatively, install through Claude Code's plugin marketplace.
+Start with [`fbx`](skills/fbx/SKILL.md) for the full workflow. Each focused skill also works on its own.
+
+| Skill | Use it to |
+| --- | --- |
+| [`fbx-define`](skills/fbx-define/SKILL.md) | Turn an idea into a clear scope and acceptance criteria. |
+| [`fbx-behave`](skills/fbx-behave/SKILL.md) | Map state changes, failures, retries and cancellation. |
+| [`fbx-feel`](skills/fbx-feel/SKILL.md) | Specify feedback, latency and recovery for a user or API client. |
+| [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Find overlooked issues in a workflow or pull request. |
+| [`fbx-verify`](skills/fbx-verify/SKILL.md) | Check each requirement and flag missing evidence. |
+| [`fbx-polish`](skills/fbx-polish/SKILL.md) | Improve a working flow and compare before and after. |
+
+<details>
+<summary>More installation options</summary>
+
+Use Node.js 22.20+ for the CLI. Omit `--skill fbx` to choose from all seven skills. Add `-g` to install globally or replace the repository name with an absolute path to install a local checkout.
+
+Alternatively, install the collection from Claude Code.
 
 ```text
 /plugin marketplace add mugiwaraluffy56/skills
 /plugin install personal-skills@personal-skills
 ```
 
-Use one installation method per agent to avoid duplicates. Invocation syntax varies by agent. For CLI installations, use `npx skills@latest check`, `update` or `remove` and review the selection. Manage plugin installs in Claude Code's plugin menu.
+Choose one installation method per agent. The optional evidence checker in `fbx-verify` requires Python 3.10+.
 
-## Migrating from the previous collection
+</details>
 
-Replace discovery prompts with `fbx-define`, delivery prompts with `fbx`, and acceptance prompts with `fbx-inspect` or `fbx-verify`. Dedicated open-source research was retired. The [previous version](https://github.com/mugiwaraluffy56/skills/tree/2ec4c4301f268c96da71f1d3ff1efc415c96604a) remains available for older workflows. Clean up obsolete local installs separately.
-
-[Authoring](docs/authoring.md) · [Evaluation scenarios](docs/evals.md) · [Publishing](docs/publishing.md) · [MIT license](LICENSE)
+[Previous collection](https://github.com/mugiwaraluffy56/skills/tree/2ec4c4301f268c96da71f1d3ff1efc415c96604a) · [Authoring](docs/authoring.md) · [MIT license](LICENSE)
