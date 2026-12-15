@@ -4,6 +4,8 @@ This repository is a collection of independently installable coding agent skills
 
 ## Start with Markdown
 
+Each skill should teach a decision or technique the agent might otherwise miss. Start with a concrete failure case.
+
 Every skill starts as Markdown. Every additional script must solve a demonstrated problem.
 
 Keep the trigger, scope and essential decisions in `SKILL.md`. Link detailed examples and optional procedures from the step that needs them. Before adding code, reproduce a failure that instructions cannot reliably prevent. Document the failure, explain why an existing check cannot catch it and add a regression test. Keep judgment calls with the agent.
