@@ -26,7 +26,7 @@ Start with `fbx` or install any skill on its own. Automatic routing depends on y
 | Engineering | [`fbx-orchestrate`](skills/fbx-orchestrate/SKILL.md) | Split work into PRs and coordinate implementation and independent reviews. |
 |  | [`fbx-refactor`](skills/fbx-refactor/SKILL.md) | Simplify code while preserving observable behavior. |
 |  | [`fbx-benchmark`](skills/fbx-benchmark/SKILL.md) | Measure performance against a comparable baseline. |
-|  | [`fbx-optimize`](skills/fbx-optimize/SKILL.md) | Find structural improvements and verify gains against a baseline. |
+|  | [`fbx-optimize`](skills/fbx-optimize/SKILL.md) | Explore 100x improvements by default and verify actual gains against a baseline. |
 |  | [`fbx-parity`](skills/fbx-parity/SKILL.md) | Compare rendered layouts and interactions against a reference. |
 | Quality | [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Find regressions and overlooked callers. |
 |  | [`fbx-verify`](skills/fbx-verify/SKILL.md) | Check each requirement against the evidence. |

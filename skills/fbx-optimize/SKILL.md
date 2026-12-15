@@ -1,11 +1,11 @@
 ---
 name: fbx-optimize
-description: "Use to improve latency, throughput, memory, CPU, storage, build time, token use or cost. Explore structural changes even without an explicit 10x target. For measurement alone use benchmarking."
+description: "Use to improve latency, throughput, memory, CPU, storage, build time, token use or cost. Explore 100x improvements by default, even when no target is given. For measurement alone use benchmarking."
 ---
 
 # Optimize
 
-Ask what would have to change for a 10x or 100x improvement. Treat that as a search question. Preserve the user's actual goal, behavior and constraints.
+Start every optimization by asking what would make a 100x improvement possible. Use that ambition to challenge the architecture. Preserve the user's actual goal, behavior and constraints.
 
 ## Establish the baseline
 
