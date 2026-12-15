@@ -21,7 +21,7 @@ test('root instructions point to CLAUDE.md without an import loop', async () => 
 test('README lists each installed skill once and links to real files', async () => {
   const readme = await read(join(root, 'README.md'));
   const names = [...readme.matchAll(/\]\(skills\/([a-z0-9-]+)\/SKILL\.md\)/g)].map(m => m[1]);
-  assert.ok(names.includes('fussy'));
+  assert.ok(names.includes('fbx'));
   assert.deepEqual(names.sort(), (await readdir(skills)).sort());
   for (const [, path] of readme.matchAll(/\]\((?!https?:)([^)#]+)(?:#[^)]*)?\)/g)) {
     assert.ok((await lstat(join(root, path))).isFile(), path);

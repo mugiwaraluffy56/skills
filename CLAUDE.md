@@ -1,6 +1,6 @@
 # Repository instructions
 
-Maintain Fussy, a collection of engineering skills built around Feature, Behavior, Experience (FBX). Keep this file canonical. The root AGENTS.md is a relative symlink to CLAUDE.md.
+Maintain the FBX engineering skills for Feature, Behavior, Experience. Keep this file canonical. The root AGENTS.md is a relative symlink to CLAUDE.md.
 
 - Read GLOSSARY.md and docs/authoring.md before changing a skill. Add or import skills only on request.
 - Keep each skill independently installable under skills/<name>/SKILL.md. No sibling dependencies, remote requirements or mandatory project scaffolding. Keep optional resources inside the same skill.

@@ -1,5 +1,5 @@
 ---
-name: fussy-behave
+name: fbx-behave
 description: "Use for the Behavior part of FBX when mapping states, failure modes, concurrency, retries, cancellation or regression scenarios. Turn a feature or bug into testable rules without implementing it."
 ---
 

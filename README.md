@@ -1,10 +1,10 @@
-# fussy
+# FBX
 
 Coding agent skills for **Feature, Behavior, Experience** (FBX).
 
-> Be fussy about voice input. I want to dictate a message, edit it, then send it myself.
+> Use FBX to add voice input. I want to dictate a message, edit it, then send it myself.
 
-A transcription endpoint can work perfectly while an old recording lands in the wrong conversation. Fussy asks the agent to follow the change all the way back to the person or system using it.
+A transcription endpoint can work perfectly while an old recording lands in the wrong conversation. FBX asks the agent to follow the change all the way back to the person or system using it.
 
 | Step | Question | Dictation example |
 | --- | --- | --- |
@@ -14,38 +14,38 @@ A transcription endpoint can work perfectly while an old recording lands in the 
 
 **How to check it** · Hold a transcription response, cancel, type another word, then release the response. Check the text, caret and send count. Verify microphone release separately.
 
-The same questions work without a UI. For a background job, check what a caller sees after an uncertain write and whether retrying can duplicate the effect. [See examples](skills/fussy/references/examples.md).
+The same questions work without a UI. For a background job, check what a caller sees after an uncertain write and whether retrying can duplicate the effect. [See examples](skills/fbx/references/examples.md).
 
 ## Start with one skill
 
 ```bash
-npx skills@latest add mugiwaraluffy56/skills --skill fussy
+npx skills@latest add mugiwaraluffy56/skills --skill fbx
 ```
 
 Choose your agent in the installer. Add `-g` for global availability. For a local checkout, replace `mugiwaraluffy56/skills` with its absolute path. Use Node.js 22.20+ for the CLI.
 
 ```text
-Use fussy to plan sandbox recovery. No code yet.
-Use fussy to fix stale search results when requests finish out of order.
-Use fussy to review this branch against the original issue. Read only.
+Use fbx to plan sandbox recovery. No code yet.
+Use fbx to fix stale search results when requests finish out of order.
+Use fbx to review this branch against the original issue. Read only.
 ```
 
-Start with the requested outcome. Fussy uses one check for mechanical changes, a short set of scenarios for ordinary work, and explicit failure and recovery checks for risky changes. No mandatory spec files or extra agents. Give the agent only the access needed for the task.
+Start with the requested outcome. FBX uses one check for mechanical changes, a short set of scenarios for ordinary work, and explicit failure and recovery checks for risky changes. No mandatory spec files or extra agents. Give the agent only the access needed for the task.
 
 ## Pick a narrower skill
 
-Every skill works on its own. Start with [fussy](skills/fussy/SKILL.md) for the full workflow. Use the others to focus on one decision.
+Every skill works on its own. Start with [fbx](skills/fbx/SKILL.md) for the full workflow. Use the others to focus on one decision.
 
 | Skill | Example request |
 | --- | --- |
-| [fussy-define](skills/fussy-define/SKILL.md) | Scope offline editing. What belongs in the first version? |
-| [fussy-behave](skills/fussy-behave/SKILL.md) | Map cancellation racing a successful upload. |
-| [fussy-feel](skills/fussy-feel/SKILL.md) | What should our API client see during recovery? |
-| [fussy-inspect](skills/fussy-inspect/SKILL.md) | Audit this diff for regressions without editing. |
-| [fussy-verify](skills/fussy-verify/SKILL.md) | Check every promise in the issue against the current build. |
-| [fussy-polish](skills/fussy-polish/SKILL.md) | Improve CLI error recovery while preserving the JSON output. |
+| [fbx-define](skills/fbx-define/SKILL.md) | Scope offline editing. What belongs in the first version? |
+| [fbx-behave](skills/fbx-behave/SKILL.md) | Map cancellation racing a successful upload. |
+| [fbx-feel](skills/fbx-feel/SKILL.md) | What should our API client see during recovery? |
+| [fbx-inspect](skills/fbx-inspect/SKILL.md) | Audit this diff for regressions without editing. |
+| [fbx-verify](skills/fbx-verify/SKILL.md) | Check every promise in the issue against the current build. |
+| [fbx-polish](skills/fbx-polish/SKILL.md) | Improve CLI error recovery while preserving the JSON output. |
 
-Inspect looks for overlooked issues. Verify starts from known requirements and reports what passed, failed or remains unverified. Its optional offline [coverage checker](skills/fussy-verify/SKILL.md#optional-automated-coverage-check) needs Python 3.10+. It checks the report's consistency. You still need to inspect the evidence.
+Inspect looks for overlooked issues. Verify starts from known requirements and reports what passed, failed or remains unverified. Its optional offline [coverage checker](skills/fbx-verify/SKILL.md#optional-automated-coverage-check) needs Python 3.10+. It checks the report's consistency. You still need to inspect the evidence.
 
 ## Install the collection
 
@@ -65,6 +65,6 @@ Use one installation method per agent to avoid duplicates. Invocation syntax var
 
 ## Migrating from the previous collection
 
-Replace discovery prompts with `fussy-define`, delivery prompts with `fussy`, and acceptance prompts with `fussy-inspect` or `fussy-verify`. Dedicated open-source research was retired. The [previous version](https://github.com/mugiwaraluffy56/skills/tree/2ec4c4301f268c96da71f1d3ff1efc415c96604a) remains available for older workflows. Clean up obsolete local installs separately.
+Replace discovery prompts with `fbx-define`, delivery prompts with `fbx`, and acceptance prompts with `fbx-inspect` or `fbx-verify`. Dedicated open-source research was retired. The [previous version](https://github.com/mugiwaraluffy56/skills/tree/2ec4c4301f268c96da71f1d3ff1efc415c96604a) remains available for older workflows. Clean up obsolete local installs separately.
 
 [Authoring](docs/authoring.md) · [Evaluation scenarios](docs/evals.md) · [Publishing](docs/publishing.md) · [MIT license](LICENSE)

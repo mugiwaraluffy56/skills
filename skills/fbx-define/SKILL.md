@@ -1,5 +1,5 @@
 ---
-name: fussy-define
+name: fbx-define
 description: "Use to scope a feature, bug, refactor or optimization before coding, especially a vague idea or disputed requirement. Produce the Feature part of FBX with observable acceptance criteria. Stop before implementation."
 ---
 

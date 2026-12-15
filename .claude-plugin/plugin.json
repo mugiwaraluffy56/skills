@@ -1,6 +1,6 @@
 {
   "name": "personal-skills",
   "version": "0.2.0",
-  "description": "Fussy helps coding agents define, implement and verify Feature, Behavior and Experience (FBX).",
+  "description": "Engineering skills for the FBX workflow (Feature, Behavior, Experience).",
   "license": "MIT"
 }

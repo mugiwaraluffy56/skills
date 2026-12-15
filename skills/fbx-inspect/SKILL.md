@@ -1,5 +1,5 @@
 ---
-name: fussy-inspect
+name: fbx-inspect
 description: "Use for a read-only FBX audit of a PR, branch or existing workflow to find overlooked outcomes, behavioral defects and experience regressions, even without a written spec. Prioritize actionable findings."
 ---
 

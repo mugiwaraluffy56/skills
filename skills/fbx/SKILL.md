@@ -1,9 +1,9 @@
 ---
-name: fussy
-description: "Use for 'be fussy', FBX (Feature, Behavior, Experience) engineering requests or end-to-end changes where behavior and consumer experience need to be designed and verified together. Applies to UI, APIs, workers and infrastructure. Honor spec-only and review-only requests."
+name: fbx
+description: "Use for FBX (Feature, Behavior, Experience) software engineering requests or end-to-end changes where behavior and consumer experience need to be designed and verified together. Applies to UI, APIs, workers and infrastructure. Honor spec-only and review-only requests."
 ---
 
-# Fussy
+# FBX
 
 Work in order. Settle the outcome, walk the behavior, then specify the experience **before** choosing an implementation. Carry the same checks through delivery. Use the project's tools and permissions. No framework setup required.
 

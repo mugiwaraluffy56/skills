@@ -1,5 +1,5 @@
 ---
-name: fussy-verify
+name: fbx-verify
 description: "Use to verify a delivered change against FBX requirements, a spec or acceptance checks. Run safe tests, reconcile coverage, and separate failures from missing evidence. Includes an optional offline report checker."
 ---
 

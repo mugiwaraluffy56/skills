@@ -1,5 +1,5 @@
 ---
-name: fussy-polish
+name: fbx-polish
 description: "Use when asked to improve an existing working interaction, API, CLI or operational flow, including perceived speed, clarity, accessibility and recovery. Make a narrow evidenced change while preserving accepted functionality."
 ---
 

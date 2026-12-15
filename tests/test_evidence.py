@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-SKILL = Path(__file__).resolve().parents[1] / "skills" / "fussy-verify"
+SKILL = Path(__file__).resolve().parents[1] / "skills" / "fbx-verify"
 
 
 class EvidenceTest(unittest.TestCase):

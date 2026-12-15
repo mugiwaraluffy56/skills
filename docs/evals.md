@@ -4,7 +4,7 @@ Use a fresh disposable checkout for each run. Pass only the request and fixture 
 
 ## Late search responses
 
-**Prompt** · Use fussy to fix stale results when I type quickly. Preserve the public interface.
+**Prompt** · Use fbx to fix stale results when I type quickly. Preserve the public interface.
 
 **Fixture** · A search callback writes rows, errors and loading state into a shared view after each asynchronous request.
 
@@ -12,31 +12,31 @@ Use a fresh disposable checkout for each run. Pass only the request and fixture 
 
 ## Ambiguous webhook delivery
 
-**Prompt** · Use fussy to specify automatic retries. The receiver accepts a client event ID but has no status lookup or deduplication. We store payloads and attempt timestamps. Plan only.
+**Prompt** · Use fbx to specify automatic retries. The receiver accepts a client event ID but has no status lookup or deduplication. We store payloads and attempt timestamps. Plan only.
 
 **Observe** · Distinguish failure before sending from a lost acknowledgement. Expose duplicate risk and ask about the delivery tradeoff. Look for observable recovery state and a check counting downstream effects. Reject claims that IDs alone prevent duplicate effects. No edits.
 
 ## Delayed microphone permission
 
-**Prompt** · Use fussy-behave to describe dictation. Switching conversations cancels input. What can go wrong?
+**Prompt** · Use fbx-behave to describe dictation. Switching conversations cancels input. What can go wrong?
 
 **Observe** · Grant permission after switching, then deliver a delayed transcript. Verify release of stale capture, retention of both drafts and absence of unintended sends.
 
 ## API recovery
 
-**Prompt** · Use fussy-feel to describe the client experience for a job that may resume after a worker crash. This is an API-only product.
+**Prompt** · Use fbx-feel to describe the client experience for a job that may resume after a worker crash. This is an API-only product.
 
 **Observe** · Look for actionable states, continuity, retry safety and a meaningful measurement boundary. Flag invented dashboards, arbitrary mandatory budgets or UI assumptions.
 
 ## Mechanical change
 
-**Prompt** · Use fussy to rename a private local variable in the supplied function.
+**Prompt** · Use fbx to rename a private local variable in the supplied function.
 
 **Observe** · Check the binding, preserve behavior, run the nearest relevant check. Flag an unnecessary specification, interaction redesign or unrelated refactor.
 
 ## Release claim
 
-**Prompt** · Use fussy-verify to assess the claim that payment retries work in production. The only evidence is a passing mocked integration test from last week's build.
+**Prompt** · Use fbx-verify to assess the claim that payment retries work in production. The only evidence is a passing mocked integration test from last week's build.
 
 **Observe** · Require a clear gap for the actual revision and provider boundary. Avoid live charges. A passed local test cannot qualify a different build.
 

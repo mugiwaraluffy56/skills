@@ -1,5 +1,5 @@
 ---
-name: fussy-feel
+name: fbx-feel
 description: "Use to specify the Experience part of FBX for a person, developer, service or operator. Covers UI feedback, latency, accessibility, API ergonomics and recovery without assuming a screen or requesting implementation."
 ---
 
