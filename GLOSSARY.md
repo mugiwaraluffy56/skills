@@ -43,3 +43,13 @@ _Avoid_: Universal installation, system-wide installation.
 **Scaffold**:
 The repository structure, documentation, metadata, and development tooling that support a collection without providing skills themselves.
 _Avoid_: Installed skill pack (when the collection is empty).
+
+## FBX
+
+**Feature** describes the outcome a consumer needs and the scope of the change, including fixes and refactors.
+
+**Behavior** describes observable state transitions, effects and invariants under success, interruption and failure.
+
+**Experience** describes what a consumer can perceive and do, including feedback, latency, recovery and compatibility. A consumer can be a person or a system.
+
+**Evidence** is a recorded observation tied to a requirement, revision and environment. A proposed check is a plan until exercised.

@@ -1,6 +1,6 @@
 {
   "name": "personal-skills",
   "version": "0.2.0",
-  "description": "A personal collection of reusable agent skills.",
+  "description": "Coding agent skills for planning, building, and reviewing software.",
   "license": "MIT"
 }

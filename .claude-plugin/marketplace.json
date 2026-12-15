@@ -5,7 +5,7 @@
     {
       "name": "personal-skills",
       "source": "./",
-      "description": "A personal collection of reusable agent skills."
+      "description": "Coding agent skills for planning, building, and reviewing software."
     }
   ]
 }

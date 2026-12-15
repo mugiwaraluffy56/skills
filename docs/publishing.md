@@ -1,25 +1,8 @@
 # Publishing
 
-## First push
+## Before publishing
 
-The GitHub repository is `mugiwaraluffy56/skills`. For a fresh local checkout without a configured remote:
-
-1. Verify the repository path in `README.md` matches the intended remote.
-2. Review the plugin marketplace owner and names in `.claude-plugin/`.
-3. Review the MIT license and copyright holder.
-4. Run `npm ci` and `npm run check`.
-5. Commit and push:
-
-```bash
-git add .
-git commit -m "Initialize skills repository scaffold"
-git remote add origin https://github.com/mugiwaraluffy56/skills.git
-git push -u origin main
-```
-
-If the remote already contains commits, reconcile its history first rather than force-pushing. No npm publishing is needed; the skills CLI installs directly from GitHub. Private repositories require Git credentials with access.
-
-Publishing the empty scaffold is fine, but skill discovery will return no skills until you add one. Do not advertise an empty catalog as an installable skill pack.
+Use the existing `mugiwaraluffy56/skills` remote. Keep the `personal-skills` plugin identifier stable and rely on automatic discovery. Run `npm ci` and `npm run check`, then try the local checkout in a disposable consumer project. The GitHub source in the README uses the default branch. Verify the branch under review locally before merging.
 
 ## Releases
 
@@ -43,7 +26,7 @@ For reproducible CLI installs, consumers can use a tag URL as the source:
 npx skills@latest add https://github.com/mugiwaraluffy56/skills/tree/v0.1.1
 ```
 
-## Smoke test after adding the first skill
+## Smoke test after release
 
 From a disposable project, run `npx skills@latest add mugiwaraluffy56/skills --list`, install a named skill for the desired agent, and verify its behavior. Separately test `/plugin marketplace add mugiwaraluffy56/skills` and `/plugin install personal-skills@personal-skills` inside Claude Code. CI checks structure, not live agent compatibility.
 
