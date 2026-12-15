@@ -65,4 +65,4 @@ Choose one installation method per agent. The optional validators in `fbx-verify
 
 </details>
 
-[Previous collection](https://github.com/mugiwaraluffy56/skills/tree/2ec4c4301f268c96da71f1d3ff1efc415c96604a) · [Authoring](docs/authoring.md) · [MIT license](LICENSE)
+[Previous collection](https://github.com/mugiwaraluffy56/skills/tree/2ec4c4301f268c96da71f1d3ff1efc415c96604a) · [Behavioral trials](docs/behavioral-trials.md) · [Authoring](docs/authoring.md) · [MIT license](LICENSE)
