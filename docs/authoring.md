@@ -2,6 +2,14 @@
 
 Use one self-contained skill for each distinct task. The main workflow must operate with no sibling skills installed. Keep routing descriptions specific so a review request cannot accidentally trigger implementation.
 
+## Decide what belongs in the skill
+
+Start with a request the current collection mishandles. Identify the smallest decision that fixes it. Improve the existing owner before adding another trigger. Keep input, stopping condition and the observable result in the entry point. Put optional detail behind a relative link. A safety condition belongs before the action it governs.
+
+Every skill starts as Markdown. A script needs a reproducible problem and a deterministic answer. For instance, a long report can omit a required ID. Set comparison reliably finds that omission. The same comparison cannot judge whether the attached evidence is convincing. Check existing validators first. Include the failing case and a nearby valid case with any tooling change.
+
+For instruction changes, compare the same prompt with the previous version and without the skill. Use fresh sessions and a rubric the worker cannot see. Report ties and regressions. See [behavioral trials](behavioral-trials.md).
+
 ## Format
 
 `SKILL.md` begins with YAML frontmatter containing:

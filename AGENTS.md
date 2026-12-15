@@ -2,6 +2,12 @@
 
 This repository is a collection of independently installable coding agent skills. FBX is one workflow in the collection. Edit shared instructions here. Keep `CLAUDE.md` as a relative symlink to `AGENTS.md`.
 
+## Start with Markdown
+
+Every skill starts as Markdown. Every additional script must solve a demonstrated problem.
+
+Keep the trigger, scope and essential decisions in `SKILL.md`. Link detailed examples and optional procedures from the step that needs them. Before adding code, reproduce a failure that instructions cannot reliably prevent. Document the failure, explain why an existing check cannot catch it and add a regression test. Keep judgment calls with the agent.
+
 ## Choose the right file
 
 - Start with the affected `skills/<name>/SKILL.md`. Read [authoring](docs/authoring.md) and the [glossary](GLOSSARY.md) before changing a skill.

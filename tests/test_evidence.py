@@ -73,7 +73,7 @@ class EvidenceTest(unittest.TestCase):
                 self.check(2, "Invalid input")
 
     def test_documented_example(self):
-        examples = re.findall(r"```json\n(.*?)\n```", (SKILL / "SKILL.md").read_text(encoding="utf-8"), re.S)
+        examples = re.findall(r"```json\n(.*?)\n```", (SKILL / "references/coverage.md").read_text(encoding="utf-8"), re.S)
         self.required, self.report = map(json.loads, examples)
         self.report["revision"] = "new"
         self.check(1, "B1: fail")
