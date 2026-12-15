@@ -1,17 +1,17 @@
-# Working on FBX
+# skills
 
-This repository distributes coding agent skills. Edit shared instructions here. Keep `CLAUDE.md` as a relative symlink to `AGENTS.md`.
+This repository is a collection of independently installable coding agent skills. FBX is one workflow in the collection. Edit shared instructions here. Keep `CLAUDE.md` as a relative symlink to `AGENTS.md`.
 
 ## Choose the right file
 
 - Start with the affected `skills/<name>/SKILL.md`. Read [authoring](docs/authoring.md) and the [glossary](GLOSSARY.md) before changing a skill.
-- Put end-to-end decisions in `fbx`. Keep each focused skill usable on its own. If a rule affects both, check that their guidance agrees.
+- For changes to the FBX workflow, check that `fbx` and the affected focused skills agree. Keep each usable on its own.
 - Keep examples, templates and helpers inside the skill that uses them. Installed skills cannot rely on sibling folders or repository tooling.
 - Add or import a skill only when requested. Link each skill once in the README. Keep plugin discovery automatic.
 
 ## Write for the agent doing the work
 
-Start with a realistic request. Identify the decision the agent might get wrong and give it a way to check the result.
+Start with a realistic request. Identify the decision the agent might get wrong and give it a way to check the result. For the FBX workflow, cover three questions.
 
 1. **Feature.** State the outcome and scope. Preserve the distinction between planning, reviewing and editing.
 2. **Behavior.** Show what changes, what must stay true and which failure could slip past a happy-path test.

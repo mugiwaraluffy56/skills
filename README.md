@@ -1,18 +1,32 @@
-# FBX
+# skills
 
-**Feature, Behavior, Experience.** A set of skills that helps coding agents decide what to build, work through edge cases, and check the result from the user's side.
+My collection of coding agent skills for planning, building, and reviewing software.
 
 ## install
 
 ```sh
-npx skills@latest add mugiwaraluffy56/skills --skill fbx
+npx skills@latest add mugiwaraluffy56/skills
 ```
 
-Choose your agent, then try a prompt.
+Choose the skills you want and the agent you use.
+
+## available skills
+
+| Skill | Use it to |
+| --- | --- |
+| [`fbx`](skills/fbx/SKILL.md) | Take a feature from the initial request through implementation and verification. |
+| [`fbx-define`](skills/fbx-define/SKILL.md) | Turn an idea into a clear scope and acceptance criteria. |
+| [`fbx-behave`](skills/fbx-behave/SKILL.md) | Map state changes, failures, retries and cancellation. |
+| [`fbx-feel`](skills/fbx-feel/SKILL.md) | Specify feedback, latency and recovery for a user or API client. |
+| [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Find overlooked issues in a workflow or pull request. |
+| [`fbx-verify`](skills/fbx-verify/SKILL.md) | Check each requirement and flag missing evidence. |
+| [`fbx-polish`](skills/fbx-polish/SKILL.md) | Improve a working flow and compare before and after. |
+
+## example
+
+The `fbx` skill uses **Feature, Behavior, Experience** to turn a request into checks the agent can run.
 
 > Use fbx to add voice input to the composer. Let me edit the transcript before I send it.
-
-## how it works
 
 | Step | What the agent checks |
 | --- | --- |
@@ -24,23 +38,10 @@ One test catches a subtle bug. Delay the transcript, cancel dictation, type a wo
 
 For a background job, experience might mean knowing whether a timed-out request is safe to retry. [See more examples](skills/fbx/references/examples.md).
 
-## skills
-
-Start with [`fbx`](skills/fbx/SKILL.md) for the full workflow. Each focused skill also works on its own.
-
-| Skill | Use it to |
-| --- | --- |
-| [`fbx-define`](skills/fbx-define/SKILL.md) | Turn an idea into a clear scope and acceptance criteria. |
-| [`fbx-behave`](skills/fbx-behave/SKILL.md) | Map state changes, failures, retries and cancellation. |
-| [`fbx-feel`](skills/fbx-feel/SKILL.md) | Specify feedback, latency and recovery for a user or API client. |
-| [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Find overlooked issues in a workflow or pull request. |
-| [`fbx-verify`](skills/fbx-verify/SKILL.md) | Check each requirement and flag missing evidence. |
-| [`fbx-polish`](skills/fbx-polish/SKILL.md) | Improve a working flow and compare before and after. |
-
 <details>
 <summary>More installation options</summary>
 
-Use Node.js 22.20+ for the CLI. Omit `--skill fbx` to choose from all seven skills. Add `-g` to install globally or replace the repository name with an absolute path to install a local checkout.
+Use Node.js 22.20+ for the CLI. Add `--skill fbx` to install just that skill. Add `-g` to install globally or replace the repository name with an absolute path to install a local checkout.
 
 Alternatively, install the collection from Claude Code.
 

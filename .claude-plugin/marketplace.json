@@ -5,7 +5,7 @@
     {
       "name": "personal-skills",
       "source": "./",
-      "description": "Engineering skills for the FBX workflow (Feature, Behavior, Experience)."
+      "description": "Coding agent skills for planning, building, and reviewing software."
     }
   ]
 }
