@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+
+### Patch Changes
+
+- [#11](https://github.com/mugiwaraluffy56/skills/pull/11) [`9a60434`](https://github.com/mugiwaraluffy56/skills/commit/9a60434b597b7204034432f033a7bc8e4c5cabb8) Thanks [@mugiwaraluffy56](https://github.com/mugiwaraluffy56)! - Clarify how to choose skills and install them from GitHub, a release archive or the Claude Code marketplace. Align the plugin descriptions with the README.
+
 ## 1.1.0
 
 ### Minor Changes
