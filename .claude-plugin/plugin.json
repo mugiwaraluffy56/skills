@@ -1,6 +1,6 @@
 {
   "name": "personal-skills",
   "version": "1.0.0",
-  "description": "Coding agent skills for planning, building, and reviewing software.",
+  "description": "Coding agent skills for planning changes, debugging failures, designing interfaces and checking what shipped.",
   "license": "MIT"
 }

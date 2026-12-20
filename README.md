@@ -1,6 +1,8 @@
 # skills
 
-My collection of coding agent skills for planning, building, and reviewing software.
+Coding agent skills for planning changes, debugging failures, designing interfaces and checking what shipped.
+
+Start with **fbx** for a full task, or [pick one skill](#choose-a-skill) for a specific job. Each works on its own.
 
 ## install
 
@@ -8,73 +10,55 @@ My collection of coding agent skills for planning, building, and reviewing softw
 npx skills@latest add mugiwaraluffy56/skills
 ```
 
-Choose the skills you want and the agent you use. This installs directly from GitHub, even if the collection doesn't appear in skills.sh search.
+Choose your skills and agent when prompted. This reads the default branch directly from GitHub. You can install a skill before it appears in skills.sh search or a tagged release.
 
-To install every skill for Codex across projects, run
+[Install for Codex or Claude Code, use a ZIP, or troubleshoot](docs/install.md)
 
-```sh
-npx skills@latest add mugiwaraluffy56/skills --skill '*' -a codex -g -y
-```
+## try it
 
-If Git cloning fails, [download the ZIP](https://github.com/mugiwaraluffy56/skills/archive/refs/heads/main.zip), extract it, open the folder containing this README and run `npx skills@latest add .`.
+Ask your agent after installing `fbx`.
 
-## available skills
+> Use fbx to add voice input to the composer. Let me edit the transcript before sending.
 
-Start with `fbx` or install any skill on its own. Automatic routing depends on your agent’s ability to load other installed skills.
+FBX turns the request into three questions.
 
-| Area | Skill | Use it to |
+| | Question | What to check |
 | --- | --- | --- |
-| Full workflow | [`fbx`](skills/fbx/SKILL.md) | Plan, build and verify a change. Load relevant installed skills as needed. |
-| Research | [`fbx-research`](skills/fbx-research/SKILL.md) | Compare upstream implementations, pinned code and licenses. |
-|  | [`fbx-define`](skills/fbx-define/SKILL.md) | Set scope and acceptance criteria. |
-|  | [`fbx-investigate`](skills/fbx-investigate/SKILL.md) | Reproduce a bug and trace the first incorrect result. |
-| Design | [`fbx-behave`](skills/fbx-behave/SKILL.md) | Map state changes, failures and retries. |
-|  | [`fbx-feel`](skills/fbx-feel/SKILL.md) | Define feedback, latency and recovery for each consumer. |
-|  | [`fbx-architect`](skills/fbx-architect/SKILL.md) | Choose interfaces, state ownership and migration boundaries. |
-| Engineering | [`fbx-orchestrate`](skills/fbx-orchestrate/SKILL.md) | Split work into PRs and coordinate implementation and independent reviews. |
-|  | [`fbx-refactor`](skills/fbx-refactor/SKILL.md) | Simplify code while preserving observable behavior. |
-|  | [`fbx-benchmark`](skills/fbx-benchmark/SKILL.md) | Measure performance against a comparable baseline. |
-|  | [`fbx-optimize`](skills/fbx-optimize/SKILL.md) | Explore 100x improvements by default and verify actual gains against a baseline. |
-|  | [`fbx-craft`](skills/fbx-craft/SKILL.md) | Design dense workspaces that stay readable and usable during live updates. |
-|  | [`fbx-parity`](skills/fbx-parity/SKILL.md) | Compare rendered layouts and interactions against a reference. |
-| Quality | [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Find regressions and overlooked callers. |
-|  | [`fbx-verify`](skills/fbx-verify/SKILL.md) | Check each requirement against the evidence. |
-|  | [`fbx-polish`](skills/fbx-polish/SKILL.md) | Improve a working flow and compare before and after. |
-| Delivery | [`fbx-ship`](skills/fbx-ship/SKILL.md) | Follow a PR through checks, review and authorized release steps. |
-|  | [`fbx-eval`](skills/fbx-eval/SKILL.md) | Compare a workflow against a baseline on matched tasks. |
+| **Feature** | What can I do? | Dictate into a draft and decide when to send. |
+| **Behavior** | What if I cancel while transcription is still running? | A late result cannot change the draft or send a message. |
+| **Experience** | Can I keep writing? | Recording stops and the cursor stays where I left it. |
 
-## example
+Try canceling, typing a word and then letting the transcript arrive. Check the word, the cursor and the send history. A test that ends at cancellation misses the race.
 
-The `fbx` skill uses **Feature, Behavior, Experience** to turn a request into checks the agent can run.
+For a background job, the caller might need to know whether a timeout is safe to retry. [More examples](skills/fbx/references/examples.md)
 
-> Use fbx to add voice input to the composer. Let me edit the transcript before I send it.
+## choose a skill
 
-| Step | What the agent checks |
-| --- | --- |
-| **Feature** | Dictation inserts text into the current draft. Only the user can send it. |
-| **Behavior** | If the user cancels, a late transcript can't overwrite anything they type afterward. |
-| **Experience** | Recording stops, the draft stays intact, and the user can keep typing without clicking back into the composer. |
+`fbx` can route work to other installed skills when your agent supports it. You can also name a skill directly.
 
-One test catches a subtle bug. Delay the transcript, cancel dictation, type a word, then let the response arrive. The word should still be there, the cursor should stay put, and nothing should have been sent.
+| Task | Skill | What it does |
+| --- | --- | --- |
+| Plan and build | [`fbx`](skills/fbx/SKILL.md) | Follow a change from scope through verification. |
+| | [`fbx-define`](skills/fbx-define/SKILL.md) | Set scope and acceptance criteria. |
+| | [`fbx-behave`](skills/fbx-behave/SKILL.md) | Map state changes, failures and retries. |
+| | [`fbx-feel`](skills/fbx-feel/SKILL.md) | Specify feedback, waiting and recovery for people or systems. |
+| Investigate | [`fbx-research`](skills/fbx-research/SKILL.md) | Compare upstream implementations, licenses and pinned sources. |
+| | [`fbx-investigate`](skills/fbx-investigate/SKILL.md) | Reproduce a bug and trace the first incorrect result. |
+| Engineer | [`fbx-architect`](skills/fbx-architect/SKILL.md) | Decide who owns state and where interfaces belong. |
+| | [`fbx-orchestrate`](skills/fbx-orchestrate/SKILL.md) | Split work and coordinate independent reviews. |
+| | [`fbx-refactor`](skills/fbx-refactor/SKILL.md) | Simplify code while preserving behavior. |
+| | [`fbx-benchmark`](skills/fbx-benchmark/SKILL.md) | Compare performance under matched conditions. |
+| | [`fbx-optimize`](skills/fbx-optimize/SKILL.md) | Explore a 100x improvement and measure actual gains. |
+| Design interfaces | [`fbx-craft`](skills/fbx-craft/SKILL.md) | Design information-rich workspaces for repeated tasks and live updates. |
+| | [`fbx-parity`](skills/fbx-parity/SKILL.md) | Compare a rendered interface with a reference. |
+| | [`fbx-polish`](skills/fbx-polish/SKILL.md) | Remove friction from a working interaction. |
+| Review and deliver | [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Look for regressions and overlooked callers. |
+| | [`fbx-verify`](skills/fbx-verify/SKILL.md) | Mark each requirement passed, failed or unverified against evidence. |
+| | [`fbx-ship`](skills/fbx-ship/SKILL.md) | Track checks, reviews and authorized release steps. |
+| | [`fbx-eval`](skills/fbx-eval/SKILL.md) | Compare agent workflows on matched tasks. |
 
-For a background job, experience might mean knowing whether a timed-out request is safe to retry. [See more examples](skills/fbx/references/examples.md).
+> Use fbx-craft to audit the review queue. Can I triage with the keyboard while new reviews arrive? Report findings only.
 
-> Use fbx-optimize to reduce sandbox startup latency. Keep session isolation intact and report cold and warm starts separately.
+> Use fbx-optimize to reduce sandbox startup latency. Preserve isolation and measure cold and warm starts separately.
 
-<details>
-<summary>More installation options</summary>
-
-Use Node.js 22.20+ for the CLI. Add `--skill fbx` to install just that skill. Add `-g` to install globally or replace the repository name with an absolute path to install a local checkout.
-
-Alternatively, install the collection from Claude Code.
-
-```text
-/plugin marketplace add mugiwaraluffy56/skills
-/plugin install personal-skills@personal-skills
-```
-
-Choose one installation method per agent. The optional validators in `fbx-verify` and `fbx-research` require Python 3.10+.
-
-</details>
-
-[Previous collection](https://github.com/mugiwaraluffy56/skills/tree/2ec4c4301f268c96da71f1d3ff1efc415c96604a) · [Behavioral trials](docs/behavioral-trials.md) · [Authoring](docs/authoring.md) · [MIT license](LICENSE)
+[Releases](https://github.com/mugiwaraluffy56/skills/releases) · [Behavioral trials](docs/behavioral-trials.md) · [Authoring](docs/authoring.md) · [MIT license](LICENSE)
