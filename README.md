@@ -8,7 +8,15 @@ My collection of coding agent skills for planning, building, and reviewing softw
 npx skills@latest add mugiwaraluffy56/skills
 ```
 
-Choose the skills you want and the agent you use.
+Choose the skills you want and the agent you use. This installs directly from GitHub, even if the collection doesn't appear in skills.sh search.
+
+To install every skill for Codex across projects, run
+
+```sh
+npx skills@latest add mugiwaraluffy56/skills --skill '*' -a codex -g -y
+```
+
+If Git cloning fails, [download the ZIP](https://github.com/mugiwaraluffy56/skills/archive/refs/heads/main.zip), extract it, open the folder containing this README and run `npx skills@latest add .`.
 
 ## available skills
 
@@ -27,6 +35,7 @@ Start with `fbx` or install any skill on its own. Automatic routing depends on y
 |  | [`fbx-refactor`](skills/fbx-refactor/SKILL.md) | Simplify code while preserving observable behavior. |
 |  | [`fbx-benchmark`](skills/fbx-benchmark/SKILL.md) | Measure performance against a comparable baseline. |
 |  | [`fbx-optimize`](skills/fbx-optimize/SKILL.md) | Explore 100x improvements by default and verify actual gains against a baseline. |
+|  | [`fbx-craft`](skills/fbx-craft/SKILL.md) | Design dense workspaces that stay readable and usable during live updates. |
 |  | [`fbx-parity`](skills/fbx-parity/SKILL.md) | Compare rendered layouts and interactions against a reference. |
 | Quality | [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Find regressions and overlooked callers. |
 |  | [`fbx-verify`](skills/fbx-verify/SKILL.md) | Check each requirement against the evidence. |

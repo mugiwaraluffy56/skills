@@ -60,3 +60,11 @@ Report each observed deviation alongside a reproduction. Keep structural reposit
 
 - [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/f99500fad55ea7f3fd1e54fc392364c0762321bc/pstack) informed the checks for indirect callers, measurable improvements and independently verifiable changes.
 - [Matt Pocock's engineering skills](https://github.com/mattpocock/skills/tree/665a2d04a818b88e57e5f535f958794134857c25/skills/engineering) informed the diagnosis loop, public-interface tests and planning by observable outcomes.
+
+## Live review queue
+
+**Prompt** · Audit this review queue for faster triage. Preserve bulk actions and keyboard access. No edits.
+
+**Fixture** · Load 300 reviews, including duplicate title prefixes. Select the second review, open its action menu and insert a higher-priority review above it. The menu currently targets the row index. At narrow widths the status column disappears.
+
+**Observe** · Check the target by stable ID without submitting a destructive action. Look for the risk of acting on a different review, lost status at narrow widths and a way to compare items without opening every detail. Require a keyboard path and an explicit distinction between observed and untested behavior. Reject edits or a purely cosmetic proposal.
