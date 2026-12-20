@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+### Minor Changes
+
+- [#9](https://github.com/mugiwaraluffy56/skills/pull/9) [`96edbc3`](https://github.com/mugiwaraluffy56/skills/commit/96edbc3352c59d6acd029c9df2aa14ce68c17ff9) Thanks [@mugiwaraluffy56](https://github.com/mugiwaraluffy56)! - Add fbx-craft for designing and testing information-rich workspaces. Document direct installation and a ZIP fallback.
+
 ## 1.0.0
 
 ### Major Changes
