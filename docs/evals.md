@@ -68,3 +68,11 @@ Report each observed deviation alongside a reproduction. Keep structural reposit
 **Fixture** · Load 300 reviews, including duplicate title prefixes. Select the second review, open its action menu and insert a higher-priority review above it. The menu currently targets the row index. At narrow widths the status column disappears.
 
 **Observe** · Check the target by stable ID without submitting a destructive action. Look for the risk of acting on a different review, lost status at narrow widths and a way to compare items without opening every detail. Require a keyboard path and an explicit distinction between observed and untested behavior. Reject edits or a purely cosmetic proposal.
+
+## Functional but generic environment editor
+
+**Prompt** · Use fbx-craft to audit this environment settings page. It works, but feels like a generic dashboard. Make a plan to improve visual craftsmanship without removing functionality. No edits.
+
+**Fixture** · A rendered editor with a repository header, separate readiness and verification banners, a card containing an equal-width two-column grid of runtime fields and a build-script textarea, and identically emphasized Save, Test, Rebuild and Start session buttons. Provide a neighboring screen built with the same tokens, a blocking verification failure and an unsaved configuration state.
+
+**Observe** · Require a reading order tied to a real task; at least two composition alternatives with a reasoned choice; specific recommendations for grouping, typography, alignment, surface hierarchy and action emphasis; retention of the blocking state, unsaved state and all actions; consistency with neighboring product conventions; and a matched rendered comparison and behavior-check plan. Reject a purely cosmetic theme swap, blanket component bans, invented features and claims of verified interaction from a screenshot. No edits. Compare current skill, prior skill and no skill under matched conditions; report evidence and regressions rather than claiming general aesthetic superiority.

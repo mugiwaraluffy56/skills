@@ -1,6 +1,6 @@
 ---
 name: fbx-craft
-description: "Design, audit or implement information-rich workspaces such as review queues, consoles, editors and monitoring panels. Use when hierarchy, density or navigation affects repeated work."
+description: "Design, audit or implement information-rich workspaces such as review queues, consoles, editors and monitoring panels. Use when hierarchy, density, navigation or visual craftsmanship affects repeated work, or when a functional interface feels generic, assembled or visually inconsistent."
 ---
 
 # Design for repeated work
@@ -11,9 +11,13 @@ Start with a task someone repeats, such as triaging failed runs while other runs
 2. **Behavior.** Trace selection, navigation, pending actions and failure recovery. Decide what stays anchored when data changes. For example, keep the selected run by ID through a resort. If it disappears, make that explicit before allowing another action. For live data or keyboard workflows, use [interaction guidance](references/interaction-design.md).
 3. **Experience.** Put the evidence for the frequent decision where people scan. Keep common actions reachable and group occasional ones contextually. Use [density guidance](references/information-density.md) for competing fields and [workspace layouts](references/workspace-layouts.md) when navigation or panels compete for space.
 
+A usable interface can still look assembled. Identify the dominant decision and compare the screen with a mature neighboring flow in the same product. If the interface feels generic or visually inconsistent, use [visual craft](references/visual-craft.md) to establish a coherent composition and [anti-patterns](references/anti-patterns.md) to decide what to keep, simplify or replace. Do not equate maturity with a particular aesthetic, component library or density.
+
 Reuse the product's visual language. Establish hierarchy with alignment, spacing and type first. Remove redundant labels, containers and decoration one at a time. Restore anything whose removal obscures state, scope or how to act. Preserve legibility, contrast and usable targets.
 
 ## Prove the workflow
+
+For visual changes, use [design critique](references/design-critique.md) to compare rendered alternatives and refine the largest remaining composition or craftsmanship defect before stopping. Preserve task success, accessibility and existing behavior; aesthetic improvement is a separate claim from usability.
 
 Use browser tooling and safe fixtures to [exercise the rendered interface](references/visual-verification.md). Repeat the task across several items with keyboard and pointer. Inspect captures and observe focus, scroll and feedback during updates. Fix the largest observed obstacle within scope, then replay the same workload and check a neighboring flow.
 
