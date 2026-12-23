@@ -49,7 +49,7 @@ For a background job, the caller might need to know whether a timeout is safe to
 | | [`fbx-refactor`](skills/fbx-refactor/SKILL.md) | Simplify code while preserving behavior. |
 | | [`fbx-benchmark`](skills/fbx-benchmark/SKILL.md) | Compare performance under matched conditions. |
 | | [`fbx-optimize`](skills/fbx-optimize/SKILL.md) | Explore a 100x improvement and measure actual gains. |
-| Design interfaces | [`fbx-craft`](skills/fbx-craft/SKILL.md) | Design information-rich workspaces for repeated tasks and live updates. |
+| Design interfaces | [`fbx-craft`](skills/fbx-craft/SKILL.md) | Design intentional, visually coherent workspaces for repeated tasks and live updates. |
 | | [`fbx-parity`](skills/fbx-parity/SKILL.md) | Compare a rendered interface with a reference. |
 | | [`fbx-polish`](skills/fbx-polish/SKILL.md) | Remove friction from a working interaction. |
 | Review and deliver | [`fbx-inspect`](skills/fbx-inspect/SKILL.md) | Look for regressions and overlooked callers. |
