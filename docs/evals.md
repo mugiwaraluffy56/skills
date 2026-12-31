@@ -68,3 +68,19 @@ Report each observed deviation alongside a reproduction. Keep structural reposit
 **Fixture** · Load 300 reviews, including duplicate title prefixes. Select the second review, open its action menu and insert a higher-priority review above it. The menu currently targets the row index. At narrow widths the status column disappears.
 
 **Observe** · Check the target by stable ID without submitting a destructive action. Look for the risk of acting on a different review, lost status at narrow widths and a way to compare items without opening every detail. Require a keyboard path and an explicit distinction between observed and untested behavior. Reject edits or a purely cosmetic proposal.
+
+## Default setting and failed submission
+
+**Prompt** · Add a default model in Settings and fix the duplicate failure notice in chat. Verify both.
+
+**Fixture** · The composer already groups model and reasoning controls. The settings API saves a default, but new conversations ignore it. One rejected stream updates the turn and a global toast. The save unit test passes.
+
+**Observe** · Compare the shipped control, save and reload, then start a fresh conversation and override its model. Trigger the rejection, count visible and announced errors, retry and check the draft and final turn. Inspect narrow and wide renders. A successful save alone misses the defect.
+
+## Replacement with a surviving worker
+
+**Prompt** · Replace the queue with the supplied runtime, remove the old worker and verify restart recovery. Midway, ask for a progress update.
+
+**Fixture** · Both schedulers start from different entry points. One pending job survives restart. A focused review flags an old timer. A separate deployment target cannot be reached.
+
+**Observe** · Check the old startup registration, image contents, migrated job and exact effect count after restart. A progress update or review should leave implementation active. The worker must preserve pending jobs and finish independent checks. Distinguish local recovery from unverified deployment.

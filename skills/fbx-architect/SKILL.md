@@ -13,3 +13,5 @@ Trace a consumer action through current readers, writes and tests. Use local dom
 4. Walk a partial failure and a mixed-version rollout. Specify who can reconcile, retry or roll back. Require evidence that old consumers are gone before destructive cleanup.
 
 Return ownership, recommendation, affected paths and a test that could disprove the design. Record decisions or implement only when requested.
+
+For a replacement, trace the same action through the candidate implementation. Identify which old decisions actually disappear. If both systems still schedule, persist or reconcile the same action, explain the distinct invariant each protects or remove the duplicate from the design. Define the cutover test, rollback boundary and evidence that retires the previous owner.

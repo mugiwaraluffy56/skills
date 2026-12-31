@@ -18,3 +18,7 @@ Report each ID once, failures first.
 Record expected versus actual, reproduction and environment. Distinguish self-review from independent verification. Recheck after edits. Never average away a failure or trigger live effects for proof.
 
 For structured handoffs only, read [coverage checks](references/coverage.md) before using the optional Python 3.10+ helper. It checks the report structure, not whether observations are true.
+
+When verifying a replacement, look for evidence the old path still runs. For UI, inspect the actual interaction, including failure and recovery, and check competing surfaces for duplicate feedback. For a rollout, identify the running revision and exercise the requested consumer path. Treat evidence from earlier revisions as stale where changes can affect it.
+
+For verification alone, return the findings. When this is a check inside an implementation request, return failures and missing evidence to implementation for correction and recheck. A report does not close unfinished work.

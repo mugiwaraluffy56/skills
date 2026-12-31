@@ -13,3 +13,5 @@ Read the accepted criteria and current interfaces. Preserve IDs. For a review al
 4. Map each criterion to an owner slice. Identify what can start now and which tasks are independent.
 
 For planning requests stop here. Only for requested execution or independent review, read [coordination](references/coordination.md). Follow host permissions. Never publish, assign, delegate or share code with another provider implicitly.
+
+For implementation, carry each requested outcome through integration. Keep a removal or migration attached to the slice that takes ownership, or name the dependent cleanup slice explicitly. Reconcile the combined result against the full request after each handoff. Continue with ready work when another slice is blocked. Report a partial stack as partial.

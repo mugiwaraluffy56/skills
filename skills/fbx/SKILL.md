@@ -5,7 +5,7 @@ description: "Use for Feature, Behavior, Experience (FBX) requests or end-to-end
 
 # FBX
 
-Read the request, project instructions, nearest caller and relevant tests. Start from observed behavior. Ask only about consequential choices the available evidence cannot settle. For mechanical edits, preserve the affected invariant, run its check and stop.
+Read the request, project instructions, nearest caller and relevant tests. Start from observed behavior. Ask only about consequential choices the available evidence cannot settle. Keep a mechanical edit small. If it is one step in a larger request, return to the remaining work after checking it.
 
 ## Route by the task
 
@@ -24,9 +24,11 @@ Select the narrowest installed skill for the current decision. Load another only
 | Discover defects / check agreed requirements / improve a flow | `fbx-inspect` / `fbx-verify` / `fbx-polish` |
 | Manage release stages / compare agent workflows | `fbx-ship` / `fbx-eval` |
 
-Carry the same decisions, requirement IDs and evidence forward. Return one answer. Stop at the requested deliverable. Planning and review leave product code unchanged.
+The original request determines when work ends. For advice, planning or review alone, leave product code unchanged. During implementation, a focused skill returns its decision or findings to the parent task. Resume that task, fix in-scope failures and verify again. Honor explicit pauses and scope changes.
 
-## Follow one outcome
+For several outcomes, track each requested behavior, removal and delivery step with its proof and next action. Keep this inline. After an interruption reconcile the list with the actual diff and running revision. A status question leaves unfinished work active unless the user changes direction.
+
+## Follow each outcome
 
 1. **Feature.** Name the consumer, intended result and scope boundary. Reuse accepted criteria. Distinguish assumptions from commitments.
 2. **Behavior.** Trace success and the failure most likely to escape a test. Identify who owns the durable effect, what must never happen and how recovery ends. For asynchronous work distinguish acceptance, commit and acknowledgement. Reconcile uncertain effects before replay.
@@ -34,8 +36,14 @@ Carry the same decisions, requirement IDs and evidence forward. Return one answe
 
 Keep checks inline unless a saved spec is requested. Consult [examples](references/examples.md) only for ambiguous recovery or measurement.
 
-## Build and check
+## Implement and review
 
-When authorized, reproduce the failure or demonstrate a failing check at the consumer boundary. Implement one complete outcome including safeguards. Rerun the check and nearby regressions. Keep intermediate states safe for existing callers.
+Reproduce the problem at the consumer boundary. Keep each intermediate change safe. Repeat for every requested outcome.
 
-Compare the result to the original request. Report failures, gaps and passes with observations, revision and environment as relevant. Mocks establish only what they exercised. Keep unmeasured claims unverified. Fix in-scope failures and recheck.
+- **Replacement.** Trace the existing owner and the proposed implementation. Migrate consumers and data, then retire obsolete writers, jobs and dependencies. Verify restart and replay. A new import with the old engine still active is a partial migration.
+- **Interface.** Exercise the closest shipped interaction before choosing controls. Inspect the actual render under realistic data and a failure. Check for duplicate feedback across layers. Fix discrepancies and replay the flow.
+- **Integration.** Review the combined diff against the request. Try a case that could fail despite passing unit tests. Fix findings and rerun affected checks on the final revision.
+
+Before finishing, ask what you would do if the user said “keep going.” Do any remaining authorized work that advances the request. Diagnose failed attempts, try safe alternatives and finish independent steps. If blocked, identify the precise dependency and affected outcomes.
+
+Report observed results and remaining gaps. Separate fixtures from live use, local work from published changes and build success from deployed behavior. Keep unmeasured claims unverified.
