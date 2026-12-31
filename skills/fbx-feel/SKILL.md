@@ -13,3 +13,7 @@ Inspect the actual consumer and nearest precedent. For each important state iden
 - **Background work** Identify how operators distinguish progress, uncertain outcomes and terminal failure through existing surfaces. Keep payloads private.
 
 Give each material expectation an observation method. Separate acknowledgement from completion and name the measurement endpoints. Source budgets or label proposals. Flag judgments requiring user testing. If no experience changes, state the preserved contract and stop.
+
+## Trace a failure across surfaces
+
+Follow one rejection from its source through every renderer and announcement. Give the user one recovery point per failure. In chat, retain unsent input at the composer. Attach an interrupted response to the affected turn. Keep provider diagnostics out of generated prose. Distinguish an independent service outage from the individual failure. Check retry, dismissal, late events and reconnect for duplicate notices or lost input.
